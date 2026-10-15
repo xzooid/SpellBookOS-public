@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 88" role="img" aria-labelledby="title desc">
+<title id="title">The four drawn sigils</title>
+<desc id="desc">Circle, square, diamond, triangle.</desc>
+<g fill="none" stroke="#292521" stroke-width="2.3" stroke-linejoin="miter">
+<circle cx="44" cy="44" r="23"/>
+<path d="M125 21H171V67H125Z M252 16L280 44L252 72L224 44Z"/>
+<path d="M348 17L375 68H321Z" stroke="#7a3029"/>
+</g></svg>
