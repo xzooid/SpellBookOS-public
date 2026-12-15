@@ -22,3 +22,10 @@ The graphical installer can be explored as a design preview. A verified,
 bootable SpellBookOS ISO is still in preparation; no ISO download is published
 here yet. Preview screenshots use fixture disks and do not show a completed
 real installation.
+
+## In development
+
+Grimoire is prototyping a desktop gesture inspired by Windows selection: hold
+Super and drag on the desktop to draw a rectangle, then open a terminal in
+that area. This requires a small Labwc change and is not included in the public
+design preview or an installable ISO yet.
